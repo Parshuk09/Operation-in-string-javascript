@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <title>Hello, world!</title>
+</head>
+
+<body>
+    <h1 class="text-center">Operation on String in Javascript</h1>
+
+    <div class="container my-4 ">
+        <div class="form-floating w-75 mx-auto ">
+            <textarea class="form-control" placeholder="Add A Paragraph" id="floatingTextarea2"
+                style="height: 100px"></textarea>
+            <label for="floatingTextarea2">Add A Paragraph</label>
+        </div>
+
+    </div>
+
+    <div class="container bg-secondary w-50 mx-auto text-white p-2" style="height: 100px;" id="result">
+        Result
+
+    </div>
+
+    <div class="container my-4">
+        <div class="row">
+            <div class="col">
+                <button class="btn btn-outline-dark mb-3" onclick="toCapitalise()">Capitlise</button><br>
+                <button class="btn btn-outline-dark mb-3" onclick="countVowels()">Count Vowels</button><br>
+                <button class="btn btn-outline-dark mb-3" onclick="countConsonants()">Count Consonents</button><br>
+                <button class="btn btn-outline-dark mb-3" onclick="extract()">extract First Word</button>
+            </div>
+            <div class="col">
+                <button class="btn btn-outline-dark mb-3" onclick="toLowerCase()">Convert To Small Case</button><br>
+                <button class="btn btn-outline-dark mb-3" onclick="titleCase()">Convert To Title Case</button><br>
+                <button class="btn btn-outline-dark mb-3">Count Spaces</button><br>
+                <button class="btn btn-outline-dark mb-3">Count New Lines</button>
+            </div>
+            <div class="col">
+                <button class="btn btn-outline-dark mb-3">Replace All Spaces with Hypens</button><br>
+                <button class="btn btn-outline-dark mb-3">Sort the Words</button><br>
+                <button class="btn btn-outline-dark mb-3">Reverse the Character</button><br>
+                <button class="btn btn-outline-dark mb-3">Check the Palindrome</button>
+            </div>
+            <div class="col">
+                <button class="btn btn-outline-dark mb-3">Count The Words</button><br>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+    <!--Bootstarp Bundle with Popper-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+
+
+</body>
+
+</html>
